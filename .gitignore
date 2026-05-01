@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Discord
+node_modules/discord.js/
+node_modules/@discordjs/
